@@ -1,0 +1,59 @@
+LICENCIA DE VIRALSTUDIO
+=======================
+
+Autor y titular: timidoo2.
+Copyright (c) 2026 timidoo2. Todos los derechos reservados.
+
+ViralStudio es una aplicación NO COMERCIAL.
+
+SE PERMITE
+- Usar ViralStudio para uso personal.
+- Hacer vídeos con ViralStudio. Los vídeos que creas son TUYOS: puedes publicarlos y
+  monetizarlos en tus propias redes.
+
+ESTÁ PROHIBIDO
+- Vender, revender, alquilar o cobrar por ViralStudio o por cualquier parte de su código.
+- Compartir, regalar, redistribuir o volver a publicar la aplicación o su código.
+- Quitar o esquivar la comprobación de membresía o de licencia, o la verificación de la firma.
+- Quitar esta licencia o el nombre del autor.
+- Usar ViralStudio, o su código, para crear otro producto que se venda.
+
+PARTES DE TERCEROS
+Algunos motores de estilo incluyen código de código abierto (licencia MIT) de sus autores
+originales. Ese código sigue su propia licencia MIT; esta licencia no limita los derechos que
+la MIT concede sobre esas partes. Mira el archivo LICENSE y LICENCIA.txt dentro de cada estilo.
+
+SIN GARANTÍA
+El software se entrega "tal cual", sin garantía de ningún tipo. El autor no se hace responsable
+de ningún daño derivado de su uso.
+
+---
+
+VIRALSTUDIO LICENSE
+===================
+
+Author and holder: timidoo2.
+Copyright (c) 2026 timidoo2. All rights reserved.
+
+ViralStudio is a NON-COMMERCIAL application.
+
+YOU MAY
+- Use ViralStudio for personal use.
+- Make videos with ViralStudio. The videos you create are YOURS: you may publish and monetize
+  them on your own channels.
+
+YOU MAY NOT
+- Sell, resell, rent or charge for ViralStudio or any part of its code.
+- Share, give away, redistribute or re-publish the application or its code.
+- Remove or bypass the membership check, the license check or the signature verification.
+- Remove this license or the author's name.
+- Use ViralStudio, or its code, to build another product that is sold.
+
+THIRD-PARTY PARTS
+Some style engines include open-source code (MIT license) from their original authors. That code
+keeps its own MIT license; this license does not limit the rights MIT grants over those parts.
+See the LICENSE and LICENCIA.txt files inside each style.
+
+NO WARRANTY
+The software is provided "as is", without warranty of any kind. The author is not liable for any
+damage arising from its use.
